@@ -6,7 +6,7 @@ layout: home
 ---
 <h2>About me</h2>
 <p>I work as a research assistant at the IT Security and Cryptography group, led by Tibor Jager, at the University of Wuppertal.
-I previously studied Computer Science at Paderborn University, with a focus on theoretical computer science.
+I previously studied Computer Science at Paderborn University, with a focus on theoretical computer science during my Master.
 </p>
 <p>
 My main interest lies in the design of cryptographic schemes using public-key techniques.
@@ -19,7 +19,7 @@ Raphael Heitjohann, Jonas von der Heyden, and Tibor Jager. 2025. Rerandomizable 
 </ul>
 
 <h2>Teaching Experience</h2>
-<p>I have taught in the following courses at the University of Wuppertal.</p>
+<p>I have taught in the following courses at the University of Wuppertal:</p>
 <ul>
 <li>Provable Security (Master) 2022-2024: Held tutorials, created exercises, and corrected homework.</li>
 <li>Provable Security (Master) 2025: Held a few lectures and tutorials.</li>
@@ -29,7 +29,7 @@ Raphael Heitjohann, Jonas von der Heyden, and Tibor Jager. 2025. Rerandomizable 
 <p>I have also advised one Bachelor thesis.</p>
 
 <h2>Review Experience</h2>
-<p>I reviewed papers as a subreviewer for the following conferences.</p>
+<p>I reviewed papers as a subreviewer for the following conferences:</p>
 <ul>
 <li>CRYPTO 2022</li>
 <li>ESORICS 2022</li>
