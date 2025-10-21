@@ -37,8 +37,8 @@ Raphael Heitjohann, Jonas von der Heyden, and Tibor Jager. 2025. Rerandomizable 
 <li>ISC 2023</li>
 <li>CRYPTO 2024</li>
 <li>ISC 2024</li>
-<li>PKC 2024</li>
 <li>EUROCRYPT 2024</li>
+<li>PKC 2025</li>
 <li>ICISSP 2025</li>
 <li>ASIACRYPT 2025</li>
 </ul>
