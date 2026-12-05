@@ -6,7 +6,7 @@ layout: home
 ---
 <h2>About me</h2>
 <p>I am a PhD student as part of the IT Security and Cryptography group led by Tibor Jager at the University of Wuppertal.
-My current research focus is mainly on lattice-based cryptography. In the past I have also worked on rerandomizable garbled circuits.</p>
+My current research focus is mainly on lattice-based cryptography, specifically lattice-based constructions of attribute-based encryption. In the past I have also worked on rerandomizable garbled circuits.</p>
 
 <h2>Publications</h2>
 <ul>
